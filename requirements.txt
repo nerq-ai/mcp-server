@@ -2,3 +2,4 @@ langchain==0.2.0
 openai>=1.0.0
 flask-admin==4.1.0
 crewai>=0.50.0
+# test trigger
